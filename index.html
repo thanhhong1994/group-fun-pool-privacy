@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Group Fun Pool – Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; line-height: 1.55; margin: 0; }
+    header { padding: 28px 18px; background: #0b1220; color: #fff; }
+    main { max-width: 860px; margin: 0 auto; padding: 18px; }
+    h1 { margin: 0 0 6px 0; font-size: 26px; }
+    h2 { margin-top: 22px; }
+    .muted { color: #cbd5e1; }
+    .card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 14px; margin: 12px 0; }
+    code { background: #eef2ff; padding: 2px 6px; border-radius: 6px; }
+    a { color: #2563eb; }
+    footer { padding: 18px; color: #64748b; text-align: center; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Group Fun Pool – Privacy Policy</h1>
+    <div class="muted">Effective date: <span id="effective"></span></div>
+  </header>
+
+  <main>
+    <div class="card">
+      <strong>Short version:</strong>
+      <ul>
+        <li>Group Fun Pool stores trip and expense data so your group can split costs.</li>
+        <li>We do not sell your personal data.</li>
+        <li>Data is stored using Google Firebase (Firestore).</li>
+        <li>You can request deletion by contacting us.</li>
+      </ul>
+    </div>
+
+    <h2>1) Who we are</h2>
+    <p>
+      This Privacy Policy explains how the app <strong>Group Fun Pool</strong> (“the App”) collects, uses, and shares
+      information. If you have questions, contact us at:
+      <br />
+      <strong>Email:</strong> <a href="mailto:YOUR_SUPPORT_EMAIL">YOUR_SUPPORT_EMAIL</a>
+    </p>
+
+    <h2>2) Information we collect</h2>
+    <p><strong>a) Trip content you enter</strong></p>
+    <ul>
+      <li>Trip name and currency</li>
+      <li>Member names/nicknames</li>
+      <li>Transactions you record (deposits, expenses, reimbursements, transfers)</li>
+      <li>Dates you assign to actions</li>
+    </ul>
+
+    <p><strong>b) Device identifiers for sign-in</strong></p>
+    <p>
+      The App uses <strong>Firebase Authentication (Anonymous)</strong> which generates a unique identifier (UID)
+      to keep your data tied to your device session. This is not your real name unless you type it as a member name.
+    </p>
+
+    <p><strong>c) Camera permission (optional)</strong></p>
+    <p>
+      If you use “Join by QR”, the App uses your camera only to scan QR codes. The App does not record video.
+    </p>
+
+    <h2>3) How we use information</h2>
+    <ul>
+      <li>To calculate balances, fund totals, and “settle up” suggestions</li>
+      <li>To sync trip data between group members who join the same trip</li>
+      <li>To export a summary/ledger to Excel on your device when you choose Export</li>
+      <li>To maintain app security and prevent abuse</li>
+    </ul>
+
+    <h2>4) Where your data is stored</h2>
+    <p>
+      Trip data is stored in <strong>Google Firebase</strong> services (e.g., Firestore). This enables real-time sync
+      between group members.
+    </p>
+
+    <h2>5) Sharing of information</h2>
+    <p>
+      Your trip data is shared with people you invite or who join using your trip QR code. We do not sell your data.
+      We may share information with service providers (such as Firebase) to operate the App.
+    </p>
+
+    <h2>6) Data retention</h2>
+    <p>
+      We keep trip data as long as it is stored in our Firebase project or until you request deletion. You can request
+      deletion by emailing us at the address above and including your trip name and approximate creation date.
+    </p>
+
+    <h2>7) Your choices</h2>
+    <ul>
+      <li>You can choose what member name to display in a trip.</li>
+      <li>You can avoid camera usage by not using QR scanning.</li>
+      <li>You can request deletion of your data by contacting us.</li>
+    </ul>
+
+    <h2>8) Children’s privacy</h2>
+    <p>
+      Group Fun Pool is not intended for children under 13. We do not knowingly collect personal information from children.
+    </p>
+
+    <h2>9) Changes to this policy</h2>
+    <p>
+      We may update this policy from time to time. We will update the “Effective date” at the top when changes are made.
+    </p>
+
+    <div class="card">
+      <strong>Contact</strong><br/>
+      Email: <a href="mailto:YOUR_SUPPORT_EMAIL">YOUR_SUPPORT_EMAIL</a>
+    </div>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Group Fun Pool
+  </footer>
+
+  <script>
+    const d = new Date();
+    document.getElementById("year").textContent = d.getFullYear();
+    document.getElementById("effective").textContent = d.toLocaleDateString();
+  </script>
+</body>
+</html>
